@@ -13,8 +13,6 @@ This repo holds code for [TransUNet: Transformers Make Strong Encoders for Medic
 }
 ```
 
-
-
 ## Usage
 
 ### 1. Download Google pre-trained ViT models
@@ -54,7 +52,6 @@ python test.py --dataset Synapse --vit_name R50-ViT-B_16
 ## Reference
 
 ## Citations
-
 
 ```bibtex
   title={TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation},
